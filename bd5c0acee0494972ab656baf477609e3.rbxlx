@@ -1,0 +1,1132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+<Item class="Workspace" referent="workspace">
+  <Properties><string name="Name">Workspace</string></Properties>
+  <Children>
+    <Item class="Model" referent="tsunami_model">
+      <Properties><string name="Name">Tsunami</string></Properties>
+      <Children>
+        <Item class="Part" referent="p_97_Agua_x0_z0">
+          <Properties>
+            <string name="Name">Agua_x0_z0</string>
+        <Vector3 name="Position"><X>0.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x1_z0">
+          <Properties>
+            <string name="Name">Agua_x1_z0</string>
+        <Vector3 name="Position"><X>1.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x2_z0">
+          <Properties>
+            <string name="Name">Agua_x2_z0</string>
+        <Vector3 name="Position"><X>2.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x3_z0">
+          <Properties>
+            <string name="Name">Agua_x3_z0</string>
+        <Vector3 name="Position"><X>3.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x4_z0">
+          <Properties>
+            <string name="Name">Agua_x4_z0</string>
+        <Vector3 name="Position"><X>4.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x5_z0">
+          <Properties>
+            <string name="Name">Agua_x5_z0</string>
+        <Vector3 name="Position"><X>5.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x6_z0">
+          <Properties>
+            <string name="Name">Agua_x6_z0</string>
+        <Vector3 name="Position"><X>6.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x7_z0">
+          <Properties>
+            <string name="Name">Agua_x7_z0</string>
+        <Vector3 name="Position"><X>7.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x8_z0">
+          <Properties>
+            <string name="Name">Agua_x8_z0</string>
+        <Vector3 name="Position"><X>8.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x9_z0">
+          <Properties>
+            <string name="Name">Agua_x9_z0</string>
+        <Vector3 name="Position"><X>9.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x10_z0">
+          <Properties>
+            <string name="Name">Agua_x10_z0</string>
+        <Vector3 name="Position"><X>10.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x11_z0">
+          <Properties>
+            <string name="Name">Agua_x11_z0</string>
+        <Vector3 name="Position"><X>11.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x12_z0">
+          <Properties>
+            <string name="Name">Agua_x12_z0</string>
+        <Vector3 name="Position"><X>12.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x13_z0">
+          <Properties>
+            <string name="Name">Agua_x13_z0</string>
+        <Vector3 name="Position"><X>13.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x14_z0">
+          <Properties>
+            <string name="Name">Agua_x14_z0</string>
+        <Vector3 name="Position"><X>14.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x15_z0">
+          <Properties>
+            <string name="Name">Agua_x15_z0</string>
+        <Vector3 name="Position"><X>15.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x16_z0">
+          <Properties>
+            <string name="Name">Agua_x16_z0</string>
+        <Vector3 name="Position"><X>16.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x17_z0">
+          <Properties>
+            <string name="Name">Agua_x17_z0</string>
+        <Vector3 name="Position"><X>17.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x18_z0">
+          <Properties>
+            <string name="Name">Agua_x18_z0</string>
+        <Vector3 name="Position"><X>18.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x19_z0">
+          <Properties>
+            <string name="Name">Agua_x19_z0</string>
+        <Vector3 name="Position"><X>19.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x20_z0">
+          <Properties>
+            <string name="Name">Agua_x20_z0</string>
+        <Vector3 name="Position"><X>20.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x21_z0">
+          <Properties>
+            <string name="Name">Agua_x21_z0</string>
+        <Vector3 name="Position"><X>21.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x22_z0">
+          <Properties>
+            <string name="Name">Agua_x22_z0</string>
+        <Vector3 name="Position"><X>22.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x23_z0">
+          <Properties>
+            <string name="Name">Agua_x23_z0</string>
+        <Vector3 name="Position"><X>23.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x24_z0">
+          <Properties>
+            <string name="Name">Agua_x24_z0</string>
+        <Vector3 name="Position"><X>24.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x25_z0">
+          <Properties>
+            <string name="Name">Agua_x25_z0</string>
+        <Vector3 name="Position"><X>25.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x26_z0">
+          <Properties>
+            <string name="Name">Agua_x26_z0</string>
+        <Vector3 name="Position"><X>26.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x27_z0">
+          <Properties>
+            <string name="Name">Agua_x27_z0</string>
+        <Vector3 name="Position"><X>27.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x28_z0">
+          <Properties>
+            <string name="Name">Agua_x28_z0</string>
+        <Vector3 name="Position"><X>28.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x29_z0">
+          <Properties>
+            <string name="Name">Agua_x29_z0</string>
+        <Vector3 name="Position"><X>29.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x30_z0">
+          <Properties>
+            <string name="Name">Agua_x30_z0</string>
+        <Vector3 name="Position"><X>30.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x31_z0">
+          <Properties>
+            <string name="Name">Agua_x31_z0</string>
+        <Vector3 name="Position"><X>31.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x32_z0">
+          <Properties>
+            <string name="Name">Agua_x32_z0</string>
+        <Vector3 name="Position"><X>32.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x33_z0">
+          <Properties>
+            <string name="Name">Agua_x33_z0</string>
+        <Vector3 name="Position"><X>33.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x34_z0">
+          <Properties>
+            <string name="Name">Agua_x34_z0</string>
+        <Vector3 name="Position"><X>34.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x35_z0">
+          <Properties>
+            <string name="Name">Agua_x35_z0</string>
+        <Vector3 name="Position"><X>35.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x36_z0">
+          <Properties>
+            <string name="Name">Agua_x36_z0</string>
+        <Vector3 name="Position"><X>36.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x37_z0">
+          <Properties>
+            <string name="Name">Agua_x37_z0</string>
+        <Vector3 name="Position"><X>37.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x38_z0">
+          <Properties>
+            <string name="Name">Agua_x38_z0</string>
+        <Vector3 name="Position"><X>38.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x39_z0">
+          <Properties>
+            <string name="Name">Agua_x39_z0</string>
+        <Vector3 name="Position"><X>39.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x40_z0">
+          <Properties>
+            <string name="Name">Agua_x40_z0</string>
+        <Vector3 name="Position"><X>40.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x41_z0">
+          <Properties>
+            <string name="Name">Agua_x41_z0</string>
+        <Vector3 name="Position"><X>41.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x42_z0">
+          <Properties>
+            <string name="Name">Agua_x42_z0</string>
+        <Vector3 name="Position"><X>42.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x43_z0">
+          <Properties>
+            <string name="Name">Agua_x43_z0</string>
+        <Vector3 name="Position"><X>43.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x44_z0">
+          <Properties>
+            <string name="Name">Agua_x44_z0</string>
+        <Vector3 name="Position"><X>44.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x45_z0">
+          <Properties>
+            <string name="Name">Agua_x45_z0</string>
+        <Vector3 name="Position"><X>45.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x46_z0">
+          <Properties>
+            <string name="Name">Agua_x46_z0</string>
+        <Vector3 name="Position"><X>46.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x47_z0">
+          <Properties>
+            <string name="Name">Agua_x47_z0</string>
+        <Vector3 name="Position"><X>47.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x48_z0">
+          <Properties>
+            <string name="Name">Agua_x48_z0</string>
+        <Vector3 name="Position"><X>48.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x49_z0">
+          <Properties>
+            <string name="Name">Agua_x49_z0</string>
+        <Vector3 name="Position"><X>49.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x50_z0">
+          <Properties>
+            <string name="Name">Agua_x50_z0</string>
+        <Vector3 name="Position"><X>50.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x51_z0">
+          <Properties>
+            <string name="Name">Agua_x51_z0</string>
+        <Vector3 name="Position"><X>51.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x52_z0">
+          <Properties>
+            <string name="Name">Agua_x52_z0</string>
+        <Vector3 name="Position"><X>52.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x53_z0">
+          <Properties>
+            <string name="Name">Agua_x53_z0</string>
+        <Vector3 name="Position"><X>53.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x54_z0">
+          <Properties>
+            <string name="Name">Agua_x54_z0</string>
+        <Vector3 name="Position"><X>54.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x55_z0">
+          <Properties>
+            <string name="Name">Agua_x55_z0</string>
+        <Vector3 name="Position"><X>55.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x56_z0">
+          <Properties>
+            <string name="Name">Agua_x56_z0</string>
+        <Vector3 name="Position"><X>56.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x57_z0">
+          <Properties>
+            <string name="Name">Agua_x57_z0</string>
+        <Vector3 name="Position"><X>57.500</X><Y>3.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>6.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x58_z0">
+          <Properties>
+            <string name="Name">Agua_x58_z0</string>
+        <Vector3 name="Position"><X>58.500</X><Y>3.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>7.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x59_z0">
+          <Properties>
+            <string name="Name">Agua_x59_z0</string>
+        <Vector3 name="Position"><X>59.500</X><Y>4.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>8.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x60_z0">
+          <Properties>
+            <string name="Name">Agua_x60_z0</string>
+        <Vector3 name="Position"><X>60.500</X><Y>4.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>9.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x61_z0">
+          <Properties>
+            <string name="Name">Agua_x61_z0</string>
+        <Vector3 name="Position"><X>61.500</X><Y>5.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>10.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x62_z0">
+          <Properties>
+            <string name="Name">Agua_x62_z0</string>
+        <Vector3 name="Position"><X>62.500</X><Y>5.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>11.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x63_z0">
+          <Properties>
+            <string name="Name">Agua_x63_z0</string>
+        <Vector3 name="Position"><X>63.500</X><Y>5.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>11.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x64_z0">
+          <Properties>
+            <string name="Name">Agua_x64_z0</string>
+        <Vector3 name="Position"><X>64.500</X><Y>6.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>12.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x65_z0">
+          <Properties>
+            <string name="Name">Agua_x65_z0</string>
+        <Vector3 name="Position"><X>65.500</X><Y>6.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>13.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x66_z0">
+          <Properties>
+            <string name="Name">Agua_x66_z0</string>
+        <Vector3 name="Position"><X>66.500</X><Y>7.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>14.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x67_z0">
+          <Properties>
+            <string name="Name">Agua_x67_z0</string>
+        <Vector3 name="Position"><X>67.500</X><Y>7.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>15.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x68_z0">
+          <Properties>
+            <string name="Name">Agua_x68_z0</string>
+        <Vector3 name="Position"><X>68.500</X><Y>8.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>16.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x69_z0">
+          <Properties>
+            <string name="Name">Agua_x69_z0</string>
+        <Vector3 name="Position"><X>69.500</X><Y>8.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>17.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x70_z0">
+          <Properties>
+            <string name="Name">Agua_x70_z0</string>
+        <Vector3 name="Position"><X>70.500</X><Y>8.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>17.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x71_z0">
+          <Properties>
+            <string name="Name">Agua_x71_z0</string>
+        <Vector3 name="Position"><X>71.500</X><Y>9.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>18.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x72_z0">
+          <Properties>
+            <string name="Name">Agua_x72_z0</string>
+        <Vector3 name="Position"><X>72.500</X><Y>9.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>19.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x73_z0">
+          <Properties>
+            <string name="Name">Agua_x73_z0</string>
+        <Vector3 name="Position"><X>73.500</X><Y>10.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>20.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x74_z0">
+          <Properties>
+            <string name="Name">Agua_x74_z0</string>
+        <Vector3 name="Position"><X>74.500</X><Y>10.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>21.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x75_z0">
+          <Properties>
+            <string name="Name">Agua_x75_z0</string>
+        <Vector3 name="Position"><X>75.500</X><Y>11.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>22.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x76_z0">
+          <Properties>
+            <string name="Name">Agua_x76_z0</string>
+        <Vector3 name="Position"><X>76.500</X><Y>11.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>23.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x77_z0">
+          <Properties>
+            <string name="Name">Agua_x77_z0</string>
+        <Vector3 name="Position"><X>77.500</X><Y>10.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>21.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x78_z0">
+          <Properties>
+            <string name="Name">Agua_x78_z0</string>
+        <Vector3 name="Position"><X>78.500</X><Y>9.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>19.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x79_z0">
+          <Properties>
+            <string name="Name">Agua_x79_z0</string>
+        <Vector3 name="Position"><X>79.500</X><Y>8.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>17.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x80_z0">
+          <Properties>
+            <string name="Name">Agua_x80_z0</string>
+        <Vector3 name="Position"><X>80.500</X><Y>7.500</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>15.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x81_z0">
+          <Properties>
+            <string name="Name">Agua_x81_z0</string>
+        <Vector3 name="Position"><X>81.500</X><Y>7.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>14.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Agua_x82_z0">
+          <Properties>
+            <string name="Name">Agua_x82_z0</string>
+        <Vector3 name="Position"><X>82.500</X><Y>6.000</Y><Z>-0.500</Z></Vector3>
+        <Vector3 name="Size"><X>1.000</X><Y>12.000</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>72</R><G>144</G><B>214</B></Color3uint8>
+            <float name="Transparency">0.35</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Auto_Rojo">
+          <Properties>
+            <string name="Name">Auto_Rojo</string>
+        <Vector3 name="Position"><X>94.000</X><Y>2.500</Y><Z>-6.000</Z></Vector3>
+        <Vector3 name="Size"><X>7.000</X><Y>2.000</Y><Z>4.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>180</R><G>60</G><B>55</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Auto_Techo">
+          <Properties>
+            <string name="Name">Auto_Techo</string>
+        <Vector3 name="Position"><X>95.000</X><Y>4.000</Y><Z>-5.000</Z></Vector3>
+        <Vector3 name="Size"><X>5.000</X><Y>1.000</Y><Z>2.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>90</R><G>90</G><B>90</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Casa_Muro">
+          <Properties>
+            <string name="Name">Casa_Muro</string>
+        <Vector3 name="Position"><X>64.000</X><Y>9.000</Y><Z>4.000</Z></Vector3>
+        <Vector3 name="Size"><X>6.000</X><Y>6.000</Y><Z>6.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>150</R><G>110</G><B>70</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Casa_Techo">
+          <Properties>
+            <string name="Name">Casa_Techo</string>
+        <Vector3 name="Position"><X>65.000</X><Y>12.500</Y><Z>5.000</Z></Vector3>
+        <Vector3 name="Size"><X>4.000</X><Y>1.000</Y><Z>4.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>90</R><G>90</G><B>90</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Tabla0">
+          <Properties>
+            <string name="Name">Tabla0</string>
+        <Vector3 name="Position"><X>59.000</X><Y>3.000</Y><Z>-15.000</Z></Vector3>
+        <Vector3 name="Size"><X>3.000</X><Y>0.400</Y><Z>1.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>120</R><G>85</G><B>50</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Tabla1">
+          <Properties>
+            <string name="Name">Tabla1</string>
+        <Vector3 name="Position"><X>67.000</X><Y>2.000</Y><Z>-2.000</Z></Vector3>
+        <Vector3 name="Size"><X>3.000</X><Y>0.400</Y><Z>1.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>120</R><G>85</G><B>50</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Tabla2">
+          <Properties>
+            <string name="Name">Tabla2</string>
+        <Vector3 name="Position"><X>58.000</X><Y>4.000</Y><Z>-11.000</Z></Vector3>
+        <Vector3 name="Size"><X>3.000</X><Y>0.400</Y><Z>1.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>120</R><G>85</G><B>50</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Tabla3">
+          <Properties>
+            <string name="Name">Tabla3</string>
+        <Vector3 name="Position"><X>54.000</X><Y>1.000</Y><Z>-15.000</Z></Vector3>
+        <Vector3 name="Size"><X>3.000</X><Y>0.400</Y><Z>1.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>120</R><G>85</G><B>50</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Tabla4">
+          <Properties>
+            <string name="Name">Tabla4</string>
+        <Vector3 name="Position"><X>65.000</X><Y>1.000</Y><Z>-2.000</Z></Vector3>
+        <Vector3 name="Size"><X>3.000</X><Y>0.400</Y><Z>1.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>120</R><G>85</G><B>50</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Tabla5">
+          <Properties>
+            <string name="Name">Tabla5</string>
+        <Vector3 name="Position"><X>87.000</X><Y>4.000</Y><Z>-4.000</Z></Vector3>
+        <Vector3 name="Size"><X>3.000</X><Y>0.400</Y><Z>1.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>120</R><G>85</G><B>50</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Tabla6">
+          <Properties>
+            <string name="Name">Tabla6</string>
+        <Vector3 name="Position"><X>66.000</X><Y>3.000</Y><Z>12.000</Z></Vector3>
+        <Vector3 name="Size"><X>3.000</X><Y>0.400</Y><Z>1.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>120</R><G>85</G><B>50</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Tabla7">
+          <Properties>
+            <string name="Name">Tabla7</string>
+        <Vector3 name="Position"><X>52.000</X><Y>4.000</Y><Z>-6.000</Z></Vector3>
+        <Vector3 name="Size"><X>3.000</X><Y>0.400</Y><Z>1.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>120</R><G>85</G><B>50</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Tabla8">
+          <Properties>
+            <string name="Name">Tabla8</string>
+        <Vector3 name="Position"><X>73.000</X><Y>2.000</Y><Z>1.000</Z></Vector3>
+        <Vector3 name="Size"><X>3.000</X><Y>0.400</Y><Z>1.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>120</R><G>85</G><B>50</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="p_97_Tabla9">
+          <Properties>
+            <string name="Name">Tabla9</string>
+        <Vector3 name="Position"><X>65.000</X><Y>1.000</Y><Z>5.000</Z></Vector3>
+        <Vector3 name="Size"><X>3.000</X><Y>0.400</Y><Z>1.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>120</R><G>85</G><B>50</B></Color3uint8>
+            <float name="Transparency">0.0</float>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Script" referent="mover_script">
+          <Properties><string name="Name">MoverOla</string>
+          <ProtectedString name="Source"><![CDATA[local model = script.Parent
+local speed = 14
+local RunService = game:GetService("RunService")
+RunService.Heartbeat:Connect(function(dt)
+    model:PivotTo(model:GetPivot() + CFrame.new(speed * dt, 0, 0))
+end)]]></ProtectedString>
+          </Properties>
+        </Item>
+      </Children>
+    </Item>
+    <Item class="Model" referent="flood_model">
+      <Properties><string name="Name">Inundacion</string></Properties>
+      <Children>
+        <Item class="Part" referent="flood_slab">
+          <Properties>
+            <string name="Name">LaminaAgua</string>
+<Vector3 name="Position"><X>30.000</X><Y>3.200</Y><Z>0.000</Z></Vector3>
+<Vector3 name="Size"><X>90.000</X><Y>0.600</Y><Z>36.000</Z></Vector3>
+            <Color3uint8 name="Color3uint8"><R>90</R><G>155</G><B>220</B></Color3uint8>
+            <float name="Transparency">0.45</float>
+            <bool name="Anchored">true</bool>
+          </Properties>
+        </Item>
+        <Item class="Script" referent="flood_script">
+          <Properties><string name="Name">SubirAgua</string>
+          <ProtectedString name="Source"><![CDATA[local slab = script.Parent:FindFirstChild("LaminaAgua")
+local speed = 1.5
+game:GetService("RunService").Heartbeat:Connect(function(dt)
+    if slab.Position.Y < 7 then
+        slab.Position = slab.Position + Vector3.new(0, speed * dt, 0)
+    end
+end)]]></ProtectedString>
+          </Properties>
+        </Item>
+      </Children>
+    </Item>
+    <Item class="Part" referent="baseplate">
+      <Properties>
+        <string name="Name">Baseplate</string>
+<Vector3 name="Position"><X>40.000</X><Y>-0.500</Y><Z>0.000</Z></Vector3>
+<Vector3 name="Size"><X>280.000</X><Y>1.000</Y><Z>140.000</Z></Vector3>
+        <Color3uint8 name="Color3uint8"><R>170</R><G>170</G><B>170</B></Color3uint8>
+        <bool name="Anchored">true</bool>
+      </Properties>
+    </Item>
+  </Children>
+</Item>
+<Item class="Lighting" referent="lighting"><Properties><string name="Name">Lighting</string></Properties></Item>
+<Item class="Camera" referent="camera">
+  <Properties>
+    <string name="Name">Camera</string>
+    <CFrame name="CFrame"><X>55</X><Y>30</Y><Z>85</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CFrame>
+  </Properties>
+</Item>
+</roblox>
